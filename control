@@ -1,9 +1,0 @@
-Package: com.liquidswitch.tweak
-Name: Liquid Switch
-Version: 0.1.0
-Architecture: iphoneos-arm64
-Description: 独立液态玻璃开关（轻量版）。为系统 UISwitch 叠加毛玻璃、液态高光与跟手动画，不依赖 Liquidify。
-Maintainer: LiquidSwitch
-Author: LiquidSwitch
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
