@@ -1,0 +1,9 @@
+Package: com.liquidswitch.tweak
+Name: Liquid Switch
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 独立液态玻璃开关（标准版）。Metal 实时渲染：SDF 圆角、边缘折射、色散、菲涅尔高光、投影与弹簧动画。不依赖 Liquidify。
+Maintainer: LiquidSwitch
+Author: LiquidSwitch
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
